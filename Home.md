@@ -9,7 +9,7 @@ Projeto para acionar o botão de ligar do PC utilizando um ESP32 integrado com a
 - [🧠 Como Funciona o Circuito](./🧠-Como-Funciona-o-Circuito)
 - [🚀 Possíveis Melhorias](./🚀-Possíveis-Melhorias)
 - [🛠️ Montagem Passo a Passo](./🛠️-Montagem-Passo-a-Passo)
-
+- [🔌 Integração com Sinric Pro e Alexa](./🔌-Integração-com-Sinric-Pro-e-Alexa)
 
 ---
 
